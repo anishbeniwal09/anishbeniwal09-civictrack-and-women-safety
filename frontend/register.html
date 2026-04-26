@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Civic Issue System - Register</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-register min-h-screen text-slate-900">
+<header class="site-header text-white p-4 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center">
+        <div class="site-title text-xl font-semibold">Civic Issue & Women Safety System</div>
+        <nav class="site-nav space-x-4">
+            <a href="index.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </div>
+</header>
+<main class="container mx-auto mt-10 max-w-md form-shell p-8">
+    <h1 class="text-3xl font-bold text-center mb-6">Register</h1>
+    <form id="registerForm" class="space-y-5">
+        <div>
+            <label class="block text-sm font-medium text-slate-700">Full Name</label>
+            <input id="name" type="text" required class="mt-1 block w-full rounded-lg shadow-sm" />
+        </div>
+        <div>
+            <label class="block text-sm font-medium text-slate-700">Email</label>
+            <input id="email" type="email" required class="mt-1 block w-full rounded-lg shadow-sm" />
+        </div>
+        <div>
+            <label class="block text-sm font-medium text-slate-700">Password</label>
+            <input id="password" type="password" required class="mt-1 block w-full rounded-lg shadow-sm" />
+        </div>
+        <div>
+            <label class="block text-sm font-medium text-slate-700">Role</label>
+            <select id="role" class="mt-1 block w-full rounded-lg shadow-sm">
+                <option value="USER">User</option>
+                <option value="ADMIN">Admin</option>
+            </select>
+        </div>
+        <button type="submit" class="btn-primary w-full px-4 py-2">Register</button>
+    </form>
+    <div id="message" class="mt-4 text-sm text-center"></div>
+</main>
+<script src="auth.js"></script>
+</body>
+</html>

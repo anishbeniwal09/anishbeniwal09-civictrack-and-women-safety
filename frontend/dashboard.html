@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | Civic Issue System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-dashboard min-h-screen text-slate-900">
+<header class="site-header text-white p-4 shadow-lg">
+    <div class="container mx-auto flex flex-wrap justify-between items-center gap-3">
+        <div class="site-title text-xl font-semibold">Civic Issue & Women Safety System</div>
+        <nav class="site-nav space-x-4">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="report.html">Report Issue</a>
+            <a href="issues.html">Issues</a>
+            <a href="safety.html">Women Safety</a>
+            <button id="logoutBtn" class="btn-muted px-3 py-1">Logout</button>
+        </nav>
+    </div>
+</header>
+<main class="container mx-auto mt-10">
+    <section class="panel p-6 dashboard-hero">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+                <p class="text-sm uppercase tracking-wider text-slate-500">Citizen Operations Panel</p>
+                <h1 class="text-3xl font-bold">Live Civic Dashboard</h1>
+                <p class="mt-2 text-slate-600">Track issue volume, response stages, and your most recent complaint activity in one place.</p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+                <a href="report.html" class="btn-primary px-4 py-2">New Report</a>
+                <a href="issues.html" class="btn-secondary px-4 py-2">View All Issues</a>
+            </div>
+        </div>
+    </section>
+    <div class="grid gap-6 lg:grid-cols-3">
+        <div class="card p-6">
+            <h2 class="text-lg font-semibold mb-2">Total Issues</h2>
+            <p id="totalIssues" class="text-4xl font-bold accent-text">0</p>
+        </div>
+        <div class="card p-6">
+            <h2 class="text-lg font-semibold mb-2">Your Issues</h2>
+            <p id="myIssuesCount" class="text-4xl font-bold text-emerald-600">0</p>
+        </div>
+        <div class="card p-6">
+            <h2 class="text-lg font-semibold mb-2">Latest Status</h2>
+            <p id="latestStatus" class="text-xl text-slate-700">No data yet</p>
+        </div>
+    </div>
+    <section class="panel mt-8 p-6">
+        <h2 class="text-2xl font-semibold mb-4">Status Summary</h2>
+        <div class="grid gap-4 sm:grid-cols-3">
+            <div class="soft-block p-4">
+                <div class="text-sm uppercase text-slate-500">Reported</div>
+                <div id="reportedCount" class="text-3xl font-bold accent-text">0</div>
+            </div>
+            <div class="soft-block p-4">
+                <div class="text-sm uppercase text-slate-500">In Progress</div>
+                <div id="inProgressCount" class="text-3xl font-bold text-amber-600">0</div>
+            </div>
+            <div class="soft-block p-4">
+                <div class="text-sm uppercase text-slate-500">Resolved</div>
+                <div id="resolvedCount" class="text-3xl font-bold text-emerald-600">0</div>
+            </div>
+        </div>
+    </section>
+    <section class="panel mt-8 p-6">
+        <h2 class="text-2xl font-semibold mb-4">Trend Snapshot</h2>
+        <div class="grid gap-3 sm:grid-cols-3">
+            <div class="metric-chip">
+                <p class="metric-chip-label">Reported Share</p>
+                <p id="trendReported" class="metric-chip-value">0%</p>
+            </div>
+            <div class="metric-chip">
+                <p class="metric-chip-label">In Progress Share</p>
+                <p id="trendProgress" class="metric-chip-value">0%</p>
+            </div>
+            <div class="metric-chip">
+                <p class="metric-chip-label">Resolved Share</p>
+                <p id="trendResolved" class="metric-chip-value">0%</p>
+            </div>
+        </div>
+    </section>
+    <section class="panel mt-8 p-6">
+        <h2 class="text-2xl font-semibold mb-4">Recent Issues</h2>
+        <div id="recentIssues" class="space-y-4"></div>
+    </section>
+    <section class="panel mt-8 p-6 mb-10">
+        <h2 class="text-2xl font-semibold mb-4">Activity Timeline</h2>
+        <div id="activityTimeline" class="timeline"></div>
+    </section>
+</main>
+<script src="dashboard.js"></script>
+</body>
+</html>

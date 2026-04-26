@@ -1,0 +1,23 @@
+# Java
+/target/
+**/target/
+*.log
+*.class
+*.jar
+
+# IntelliJ
+.idea/
+*.iml
+
+# uploads and temp
+/uploads/
+*/uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local H2 database files
+backend/data/*.db
+backend/data/*.trace.db
+backend/data/*.lock.db

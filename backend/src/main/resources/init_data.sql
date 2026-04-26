@@ -1,0 +1,2 @@
+-- Placeholder initialization script
+-- Data tables are auto-created by Hibernate with ddl-auto=create-drop
